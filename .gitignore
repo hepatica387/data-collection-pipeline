@@ -8,3 +8,5 @@ data/
 docs/
 notebooks/
 .ipynb_checkpoints/
+
+!README.md
