@@ -1,0 +1,10 @@
+.env
+!.gitignore
+!.env.example
+main.py
+!requirements.txt
+src/
+data/
+docs/
+notebooks/
+.ipynb_checkpoints/
